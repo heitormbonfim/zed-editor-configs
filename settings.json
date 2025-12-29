@@ -1,0 +1,55 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "terminal": {
+    "font_size": 12.0,
+  },
+  "project_panel": {
+    "auto_fold_dirs": false,
+  },
+  "sticky_scroll": {
+    "enabled": true,
+  },
+  "minimap": {
+    "show": "never",
+  },
+  "scrollbar": {
+    "axes": {
+      "horizontal": true,
+      "vertical": true,
+    },
+  },
+  "current_line_highlight": "all",
+  "cursor_blink": true,
+  "colorize_brackets": true,
+  "linked_edits": true,
+  "show_edit_predictions": true,
+  "tab_size": 2,
+  "base_keymap": "VSCode",
+  "features": {
+    "edit_prediction_provider": "none",
+  },
+  "use_system_window_tabs": true,
+  "icon_theme": "Catppuccin Latte",
+  "agent": {
+    "play_sound_when_agent_done": true,
+    "default_model": {
+      "provider": "ollama",
+      "model": "gemma3:4b",
+    },
+    "model_parameters": [],
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 14.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Github Dark",
+  },
+}
